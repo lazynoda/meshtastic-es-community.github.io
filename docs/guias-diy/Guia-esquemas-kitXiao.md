@@ -92,8 +92,8 @@ Ambas versiones incorporan:
 
 ## ⚙️ 5) Configuración de firmware
 
-- Activa telemetría del sensor ambiental (BME280) y de batería si tu build lo soporta  
-- Añade lecturas periódicas del INA3221 y publícalas por la malla  
+- Telemetría del **dispositivo** (batería): al ser un nodo solar, con un intervalo de **4 h o más**  
+- Medidas del **entorno** (BME280) y **eléctricas** (INA3221): **desactivadas**, salvo que sepas que las necesitas. Detalle en las [buenas prácticas de telemetría](../buenas-practicas.md#telemetría)  
 - Ajusta intervalos de beacon y potencia para equilibrar autonomía y cobertura
 
 ---

@@ -122,7 +122,7 @@ Si la energía de la radio no tiene "por donde salir", rebotará y te quemará l
 
 Si lo haces, **empeorarás el rendimiento de la red para todos.** Las principales opciones que **perjudican** a la malla, y que por tanto debes **EVITAR**:
 
-- **Configurar más de 3-4 saltos (hops).** No son necesarios y provocan bucles en las rutas.
+- **Configurar más de 3-4 saltos (hops) en firmware 2.7 o anterior.** No son necesarios y provocan bucles en las rutas. A partir de 2.8 funcionan de otra forma: consulta las [buenas prácticas de saltos](buenas-practicas.md#cantidad-de-saltos-máxima).
 - **Usar el modo Router sin planificarlo antes con la comunidad.** Ante la duda utiliza CLIENT o CLIENT_MUTE.
 - **Reducir los intervalos de telemetría.** Es la mayor fuente de tráfico innecesario que satura la malla.
 - **Usar el modo RangeTest.** Molesta a los demás y satura enormemente la red.
